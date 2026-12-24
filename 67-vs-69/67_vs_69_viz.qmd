@@ -63,7 +63,7 @@ geom_text(
     subtitle = "Worldwide Google Search Data: \"67\" vs. \"69\" | 2004 – Nov 2025 | Data is indexed (Max = 100)",
     x = "Date",
     y = "Search Interest",
-    caption = "Source: Google Trends                                        sudomasochist.substack.com"
+    caption = "Source: Google Trends                                        quantrariandev.substack.com"
   ) +
   theme_minimal(base_family = "Menlo", base_size = 12) +
   theme(

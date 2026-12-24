@@ -50,7 +50,7 @@ ggplot(mlb_bmi, aes(x = player_order, y = bmi)) +
   labs(
     title = "Dalton Rushing Calls Miguel Amaya a “Fat F--k”",
     subtitle = "BMI distribution for all 2026 MLB players with Rushing and Amaya highlighted for comparison",
-    caption = "Source: MLB Stats API                                                                                     @sudo_masochist",
+    caption = "Source: MLB Stats API                                                                                     quantrarian_",
     x = "2026 MLB Players (Lowest to Highest BMI)",
     y = "BMI (Body Mass Index)"
   ) +

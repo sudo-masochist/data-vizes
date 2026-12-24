@@ -57,7 +57,7 @@ ggplot(home_times_summary, aes(x = Time, y = count)) +
     title = "Most Common Home Start Times for MLB Teams",
     x = element_blank(),
     y = NULL,
-    caption = "Source: 2025 MLB Schedule                                        sudo_masochist"
+    caption = "Source: 2025 MLB Schedule                                        quantrarian_"
   ) +
   scale_y_continuous(breaks = c(5, 10, 15)) +  # exclude 0
   theme_minimal(base_family = "Menlo", base_size = 12) +
@@ -105,7 +105,7 @@ ggplot(home_times_summary, aes(x = Time, y = count)) +
     title = "Most Common Home Start Times for MLB Teams",
     x = element_blank(),
     y = NULL,
-    caption = "Source: MLB Schedule                                        sudo_masochist"
+    caption = "Source: MLB Schedule                                        quantrarian_"
   ) +
   scale_y_continuous(breaks = c(5, 10, 15)) +  # exclude 0
   theme_minimal(base_family = "Menlo", base_size = 12) +
